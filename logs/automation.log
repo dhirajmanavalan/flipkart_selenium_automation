@@ -1,0 +1,213 @@
+2026-03-11 15:48:21,119 - INFO - Starting Login Test
+2026-03-11 15:48:24,783 - INFO - Flipkart opened successfully
+2026-03-11 15:48:24,783 - INFO - Login completed using cookies
+2026-03-11 15:48:26,970 - INFO - Browser closed
+2026-03-11 15:48:26,972 - INFO - Starting Search Test
+2026-03-11 15:48:30,891 - INFO - Searching product iphone
+2026-03-11 15:48:34,781 - INFO - Search Test Completed
+2026-03-11 15:52:32,722 - INFO - Starting Login Test
+2026-03-11 15:52:36,338 - INFO - Flipkart opened successfully
+2026-03-11 15:52:36,338 - INFO - Login completed using cookies
+2026-03-11 15:52:38,504 - INFO - Browser closed
+2026-03-11 15:52:38,509 - INFO - Starting Search Test
+2026-03-11 15:52:42,674 - INFO - Searching product iphone
+2026-03-11 15:52:46,574 - INFO - Search Test Completed
+2026-03-11 15:53:00,088 - INFO - Starting Login Test
+2026-03-11 15:53:03,818 - INFO - Flipkart opened successfully
+2026-03-11 15:53:03,818 - INFO - Login completed using cookies
+2026-03-11 15:53:05,966 - INFO - Browser closed
+2026-03-11 15:53:05,969 - INFO - Starting Search Test
+2026-03-11 15:53:10,143 - INFO - Searching product
+2026-03-11 15:53:14,406 - INFO - Search Test Completed
+2026-03-12 10:15:49,861 - INFO - Starting Cart Test
+2026-03-12 10:15:54,154 - INFO - Browser opened successfully
+2026-03-12 10:15:54,154 - INFO - Searching product
+2026-03-12 10:15:56,381 - INFO - Clicking product with filters
+2026-03-12 10:16:06,397 - INFO - Product clicked successfully
+2026-03-12 10:16:27,846 - INFO - Browser closed
+2026-03-12 10:16:27,846 - INFO - Cart Test Completed Successfully
+2026-03-12 10:16:57,786 - INFO - Starting Cart Test
+2026-03-12 10:17:01,446 - INFO - Browser opened successfully
+2026-03-12 10:17:01,447 - INFO - Searching product
+2026-03-12 10:17:03,687 - INFO - Clicking product with filters
+2026-03-12 10:17:03,849 - INFO - Product clicked successfully
+2026-03-12 10:28:22,675 - INFO - Browser closed
+2026-03-12 10:28:22,676 - INFO - Cart Test Completed Successfully
+2026-03-12 10:28:26,448 - INFO - Starting Cart Test
+2026-03-12 10:28:30,272 - INFO - Browser opened successfully
+2026-03-12 10:28:30,272 - INFO - Searching product
+2026-03-12 10:28:32,345 - INFO - Clicking product with filters
+2026-03-12 10:28:32,595 - INFO - Checking add to cart
+2026-03-12 10:28:42,632 - INFO - Added to cart successful
+2026-03-12 10:30:07,544 - INFO - Browser closed
+2026-03-12 10:30:07,544 - INFO - Cart Test Completed Successfully
+2026-03-12 10:30:09,891 - INFO - Starting Cart Test
+2026-03-12 10:30:13,597 - INFO - Browser opened successfully
+2026-03-12 10:30:13,597 - INFO - Searching product
+2026-03-12 10:30:15,610 - INFO - Clicking product with filters
+2026-03-12 10:30:15,856 - INFO - Checking add to cart
+2026-03-12 10:30:25,923 - INFO - Added to cart successful
+2026-03-12 10:30:51,929 - INFO - Browser closed
+2026-03-12 10:30:51,929 - INFO - Cart Test Completed Successfully
+2026-03-12 10:30:57,136 - INFO - Starting Cart Test
+2026-03-12 10:31:00,845 - INFO - Browser opened successfully
+2026-03-12 10:31:00,845 - INFO - Searching product
+2026-03-12 10:31:02,774 - INFO - Clicking product with filters
+2026-03-12 10:31:03,234 - INFO - Checking add to cart
+2026-03-12 10:33:54,396 - INFO - Starting Cart Test
+2026-03-12 10:33:58,214 - INFO - Browser opened successfully
+2026-03-12 10:33:58,215 - INFO - Searching product
+2026-03-12 10:34:00,351 - INFO - Clicking product
+2026-03-12 10:34:00,616 - INFO - Checking Add to Cart button
+2026-03-12 10:34:10,710 - INFO - Add to Cart step completed
+2026-03-12 10:34:12,966 - INFO - Browser closed
+2026-03-12 10:37:00,692 - INFO - Starting Cart Test
+2026-03-12 10:37:04,443 - INFO - Searching product
+2026-03-12 10:37:06,613 - INFO - Clicking product
+2026-03-12 10:37:06,969 - INFO - Clicking add to cart
+2026-03-12 10:45:13,668 - INFO - Starting Cart Test
+2026-03-12 10:45:17,812 - INFO - Browser opened successfully
+2026-03-12 10:45:17,812 - INFO - Searching product
+2026-03-12 10:45:20,272 - INFO - Clicking product with filters
+2026-03-12 10:45:20,692 - INFO - Checking add to cart
+2026-03-12 10:45:40,085 - INFO - Starting Cart Test
+2026-03-12 10:45:45,424 - INFO - Browser opened successfully
+2026-03-12 10:45:45,424 - INFO - Searching product
+2026-03-12 10:45:48,347 - INFO - Clicking product with filters
+2026-03-12 10:45:48,706 - INFO - Checking add to cart
+2026-03-12 10:57:30,466 - INFO - Starting Cart Test
+2026-03-12 10:57:34,485 - INFO - Browser opened successfully
+2026-03-12 10:57:34,486 - INFO - Searching product
+2026-03-12 10:57:36,426 - INFO - Clicking product with filters
+2026-03-12 10:57:36,613 - INFO - Checking add to cart
+2026-03-12 10:58:22,141 - INFO - Starting Cart Test
+2026-03-12 10:58:26,564 - INFO - Browser opened successfully
+2026-03-12 10:58:26,564 - INFO - Searching product
+2026-03-12 10:58:28,510 - INFO - Clicking product with filters
+2026-03-12 10:58:28,746 - INFO - Checking add to cart
+2026-03-12 11:01:14,631 - INFO - Starting Cart Test
+2026-03-12 11:01:18,796 - INFO - Browser opened successfully
+2026-03-12 11:01:18,796 - INFO - Searching product
+2026-03-12 11:01:21,463 - INFO - Clicking product with filters
+2026-03-12 11:01:21,703 - INFO - Checking add to cart
+2026-03-12 11:06:33,731 - INFO - Starting Cart Test
+2026-03-12 11:06:38,022 - INFO - Browser opened successfully
+2026-03-12 11:06:38,022 - INFO - Searching product
+2026-03-12 11:06:40,344 - INFO - Clicking product with filters
+2026-03-12 11:06:40,673 - INFO - Checking add to cart
+2026-03-12 11:11:24,777 - INFO - Starting Cart Test
+2026-03-12 11:11:28,701 - INFO - Browser opened successfully
+2026-03-12 11:11:28,701 - INFO - Searching product
+2026-03-12 11:11:30,779 - INFO - Clicking product with filters
+2026-03-12 11:11:30,961 - INFO - Checking add to cart
+2026-03-12 11:21:35,458 - INFO - Starting Login Test
+2026-03-12 11:21:40,234 - INFO - Flipkart opened successfully
+2026-03-12 11:21:40,234 - INFO - Login completed using cookies
+2026-03-12 11:21:42,435 - INFO - Browser closed
+2026-03-12 11:21:53,076 - INFO - Starting Login Test
+2026-03-12 11:21:57,333 - INFO - Flipkart opened successfully
+2026-03-12 11:21:57,334 - INFO - Login completed using cookies
+2026-03-12 11:33:30,276 - INFO - Browser closed
+2026-03-12 11:48:33,959 - INFO - Starting Travel Test
+2026-03-12 11:48:37,805 - INFO - Browser opened successfully
+2026-03-12 11:48:37,805 - INFO - Clicking Flights section
+2026-03-12 11:48:38,137 - INFO - Flights page opened successfully
+2026-03-12 11:48:40,306 - INFO - Browser closed
+2026-03-12 11:48:49,572 - INFO - Starting Travel Test
+2026-03-12 11:48:53,447 - INFO - Browser opened successfully
+2026-03-12 11:48:53,447 - INFO - Clicking Flights section
+2026-03-12 11:48:53,803 - INFO - Flights page opened successfully
+2026-03-12 12:00:46,971 - INFO - Browser closed
+2026-03-12 12:00:49,340 - INFO - Starting Travel Test
+2026-03-12 12:00:53,502 - INFO - Browser opened successfully
+2026-03-12 12:00:53,503 - INFO - Clicking Flights section
+2026-03-12 12:00:53,889 - INFO - Flights page opened successfully
+2026-03-12 12:00:53,889 - INFO - Clicking my trips
+2026-03-12 12:07:00,322 - INFO - Starting Travel Test
+2026-03-12 12:07:04,290 - INFO - Browser opened successfully
+2026-03-12 12:07:04,290 - INFO - Clicking Flights section
+2026-03-12 12:07:04,633 - INFO - Flights page opened successfully
+2026-03-12 12:07:04,634 - INFO - Clicking my trips
+2026-03-12 12:28:57,777 - INFO - Browser closed
+2026-03-12 12:29:00,901 - INFO - Starting Travel Test
+2026-03-12 12:29:05,541 - INFO - Browser opened successfully
+2026-03-12 12:29:05,541 - INFO - Clicking Flights section
+2026-03-12 12:29:05,934 - INFO - Flights page opened successfully
+2026-03-12 12:29:05,934 - INFO - Clicking my trips
+2026-03-12 12:29:06,554 - INFO - Clicking plan a trip
+2026-03-12 12:29:35,493 - INFO - Starting Travel Test
+2026-03-12 12:29:39,103 - INFO - Browser opened successfully
+2026-03-12 12:29:39,103 - INFO - Clicking Flights section
+2026-03-12 12:29:39,407 - INFO - Flights page opened successfully
+2026-03-12 12:29:39,407 - INFO - Clicking my trips
+2026-03-12 12:29:39,963 - INFO - Clicking plan a trip
+2026-03-12 12:37:19,671 - INFO - Browser closed
+2026-03-12 12:37:23,906 - INFO - Starting Travel Test
+2026-03-12 12:37:27,865 - INFO - Browser opened successfully
+2026-03-12 12:37:27,865 - INFO - Clicking Flights section
+2026-03-12 12:37:28,291 - INFO - Flights page opened successfully
+2026-03-12 12:37:28,291 - INFO - Clicking my trips
+2026-03-12 12:37:28,913 - INFO - Clicking plan a trip
+2026-03-12 12:38:06,511 - INFO - Browser closed
+2026-03-12 12:38:08,133 - INFO - Starting Travel Test
+2026-03-12 12:38:12,234 - INFO - Browser opened successfully
+2026-03-12 12:38:12,234 - INFO - Clicking Flights section
+2026-03-12 12:38:12,653 - INFO - Flights page opened successfully
+2026-03-12 12:38:12,653 - INFO - Clicking my trips
+2026-03-12 12:38:13,291 - INFO - Clicking plan a trip
+2026-03-12 12:39:32,836 - INFO - Browser closed
+2026-03-12 14:36:24,186 - INFO - Starting Travel Test
+2026-03-12 14:36:29,811 - INFO - Browser opened successfully
+2026-03-12 14:36:29,811 - INFO - Clicking Flights section
+2026-03-12 14:36:30,255 - INFO - Flights page opened successfully
+2026-03-12 14:36:30,255 - INFO - Clicking my trips
+2026-03-12 14:36:32,186 - INFO - Clicking plan a trip
+2026-03-12 14:36:32,321 - INFO - CLicked round trip
+2026-03-12 14:36:32,653 - INFO - Entering from city
+2026-03-12 14:36:32,839 - INFO - Entering to city
+2026-03-12 14:36:49,655 - INFO - Starting Travel Test
+2026-03-12 14:36:53,959 - INFO - Browser opened successfully
+2026-03-12 14:36:53,960 - INFO - Clicking Flights section
+2026-03-12 14:36:54,364 - INFO - Flights page opened successfully
+2026-03-12 14:36:54,364 - INFO - Clicking my trips
+2026-03-12 14:36:55,072 - INFO - Clicking plan a trip
+2026-03-12 14:36:56,163 - INFO - CLicked round trip
+2026-03-12 14:36:56,519 - INFO - Entering from city
+2026-03-12 14:36:56,720 - INFO - Entering to city
+2026-03-12 14:37:40,501 - INFO - Browser closed
+2026-03-12 14:37:42,326 - INFO - Starting Travel Test
+2026-03-12 14:37:46,338 - INFO - Browser opened successfully
+2026-03-12 14:37:46,338 - INFO - Clicking Flights section
+2026-03-12 14:37:46,723 - INFO - Flights page opened successfully
+2026-03-12 14:37:46,723 - INFO - Clicking my trips
+2026-03-12 14:37:47,377 - INFO - Clicking plan a trip
+2026-03-12 14:37:48,380 - INFO - CLicked round trip
+2026-03-12 14:37:48,708 - INFO - Entering from city
+2026-03-12 14:37:48,878 - INFO - Entering to city
+2026-03-12 14:38:00,433 - INFO - Browser closed
+2026-03-12 15:00:48,696 - INFO - Starting Orders Test
+2026-03-12 15:00:53,544 - INFO - Clicking profile icon
+2026-03-12 15:00:54,125 - INFO - Opening Orders page
+2026-03-12 15:00:57,878 - INFO - Orders Test Completed
+2026-03-12 15:01:07,689 - INFO - Starting Orders Test
+2026-03-12 15:01:15,155 - INFO - Clicking profile icon
+2026-03-12 15:01:15,342 - INFO - Opening Orders page
+2026-03-12 15:06:44,399 - INFO - Orders Test Completed
+2026-03-12 15:37:56,224 - INFO - Starting Cart Test
+2026-03-12 15:38:02,795 - INFO - Browser opened successfully
+2026-03-12 15:38:02,795 - INFO - Searching product
+2026-03-12 15:38:06,309 - INFO - Clicking product with filters
+2026-03-12 15:43:13,262 - INFO - Browser closed
+2026-03-12 15:43:13,263 - INFO - Cart Test Completed Successfully
+2026-03-12 15:43:16,155 - INFO - Starting Cart Test
+2026-03-12 15:43:21,898 - INFO - Browser opened successfully
+2026-03-12 15:43:21,898 - INFO - Searching product
+2026-03-12 15:43:25,551 - INFO - Clicking product with filters
+2026-03-12 15:48:50,695 - INFO - Starting Cart Test
+2026-03-12 15:48:55,744 - INFO - Browser opened successfully
+2026-03-12 15:48:55,744 - INFO - Searching product
+2026-03-12 15:48:59,009 - INFO - Clicking product with filters
+2026-03-13 10:03:23,809 - INFO - Starting Cart Test
+2026-03-13 10:03:29,335 - INFO - Browser opened successfully
+2026-03-13 10:03:29,335 - INFO - Searching product
+2026-03-13 10:03:32,426 - INFO - Clicking product with filters
